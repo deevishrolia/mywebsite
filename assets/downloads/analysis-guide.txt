@@ -1,0 +1,28 @@
+DARSHNA VISHROLIA — BANKING ANALYSIS EXAMPLES
+
+All source records in these downloads are fictional. Historical experience and zonal population figures on the website are separate from these sample results.
+
+EXCEL
+Open banking-analysis-pack.xlsx. Its four worksheets correspond to the four case studies. Blue text identifies editable inputs. Calculated results use formulas; changing a displayed result cell will overwrite its formula. Each sheet uses a fixed sample range. Extending the sample requires extending its formulas and summary ranges.
+
+Reconciliation: blank posted amounts mean missing postings. Zero is a valid amount. Known difference sums only records with both expected and posted amounts; it does not include the expected fees on missing postings.
+
+Branch budget: USD, hypothetical Q1 2026. Cost variance = actual minus budget. A positive variance means overspending. The total variance rate is total variance / total budget, not an average of line-item percentages. A zero budget produces n.a. for the percentage.
+
+KYC matching: compare normalized document number, normalized name, and date of birth. Candidate counts include all records in matching groups; six candidate records represent three matching pairs. Incomplete records and conflicting identities require review. No data is merged or deleted. This limited exact-match example does not resolve aliases, document renewals, or other complex identity cases.
+
+Control follow-up: evidence must be Yes, action Complete, and retest Pass to close a finding. Missing evidence takes precedence. A failed retest remains open. The editable review date is September 30, 2026. A finding is overdue when its due date precedes that date and its status is not Closed. Findings, owners, and recommendations are included in the CSV and SQL files and the website's Inspect panel.
+
+CSV
+Each project has a source CSV. Dates use YYYY-MM-DD; money is USD. An empty posted amount is a missing value, not zero. Customer names and document numbers are demonstration identifiers.
+
+SQL
+Each .sql file is a self-contained SQLite example. Run it in a fresh SQLite session, for example:
+  sqlite3 -header -column :memory: < reconciliation.sql
+The script creates a temporary table, inserts fictional records, and runs its analysis query. It does not connect to any employer system. Start a new session to rerun the script, because the temporary table already exists within the current session.
+
+WEB FILTERS
+Branch and category/status filters change displayed rows and summary metrics. KYC matching always uses the full sample before filtering, so a duplicate in another branch remains visible as a candidate. The written takeaway below the table refers to the full sample.
+
+TOOL SCOPE
+The web examples are custom interactive tables and charts. They are not native Power BI or Tableau files. The Excel workbook was recalculated and visually reviewed using the document tooling; it has not been tested in desktop Microsoft Excel.
