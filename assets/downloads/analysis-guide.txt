@@ -21,8 +21,12 @@ Each .sql file is a self-contained SQLite example. Run it in a fresh SQLite sess
   sqlite3 -header -column :memory: < reconciliation.sql
 The script creates a temporary table, inserts fictional records, and runs its analysis query. It does not connect to any employer system. Start a new session to rerun the script, because the temporary table already exists within the current session.
 
-WEB FILTERS
-Branch and category/status filters change displayed rows and summary metrics. KYC matching always uses the full sample before filtering, so a duplicate in another branch remains visible as a candidate. The written takeaway below the table refers to the full sample.
+WEB DASHBOARDS
+Each case page shows an animated GIF walkthrough, then a live dashboard near the bottom. Click a branch bar to narrow the view, click a category bar to narrow it further, and click a record to see its finding and recommended next action. Click a selected chart item again to clear it. Reset overview restores the full sample. Previous/Next page through the records. Keyboard users can Tab between chart items and activate them with Enter or Space.
+
+The branch chart compares all branches within the selected category; the category chart compares all categories within the selected branch. The KPI cards, record explorer, and written finding reflect both selections. KYC matching uses the full source sample before filtering, so candidates linked to another branch remain visible. Missing-only reconciliation selections show n.a. for known difference, because no complete amount pairs exist.
+
+The GIF uses the same dashboard renderer and calculation logic as the live version. Its four captioned steps run for 7.5 seconds, play automatically on the page, and loop continuously. The GIF is a rendered demonstration, not a recording of an employer system.
 
 TOOL SCOPE
 The web examples are custom interactive tables and charts. They are not native Power BI or Tableau files. The Excel workbook was recalculated and visually reviewed using the document tooling; it has not been tested in desktop Microsoft Excel.

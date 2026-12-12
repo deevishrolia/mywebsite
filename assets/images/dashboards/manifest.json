@@ -1,0 +1,82 @@
+{
+  "reconciliation": {
+    "title": "Reconciliation overview",
+    "period": "Member fees · USD · Fictional sample",
+    "groups": [
+      "Matched",
+      "Amount mismatch",
+      "Missing posting"
+    ],
+    "chart": "Exception mix",
+    "branchTitle": "Exceptions by branch",
+    "purpose": "Find unmatched fees, distinguish missing postings from amount errors, and trace each exception to a record.",
+    "steps": [
+      "Start with the overall match rate and exception count.",
+      "Click North to isolate its two exceptions.",
+      "Click Missing posting to see the $20 gap.",
+      "Open TX-004 to see the evidence needed before adjustment."
+    ],
+    "frames": 4
+  },
+  "budget-reporting": {
+    "title": "Branch financial performance",
+    "period": "Q1 2026 · USD · Fictional sample",
+    "groups": [
+      "People",
+      "Premises",
+      "Technology",
+      "Operations"
+    ],
+    "chart": "Cost variance by category",
+    "branchTitle": "Budget vs actual by branch",
+    "purpose": "Explain the $25,600 budget overrun, identify the expense driver, and prioritize the management review.",
+    "steps": [
+      "Compare actual expenditure with the approved budget.",
+      "Click North to inspect its $4,900 overspend.",
+      "Click Technology to isolate the $3,000 variance.",
+      "Open the expense line to see the recommended review."
+    ],
+    "frames": 4
+  },
+  "kyc-consolidation": {
+    "title": "KYC data quality",
+    "period": "16 fictional IDs · Matching across all branches",
+    "groups": [
+      "Duplicate candidate",
+      "Identity conflict",
+      "Incomplete identity",
+      "No duplicate found"
+    ],
+    "chart": "Identity review categories",
+    "branchTitle": "Records needing review by branch",
+    "purpose": "Separate exact-match candidates, conflicting identities, and missing fields before branch teams resolve customer IDs.",
+    "steps": [
+      "Review the 6 candidates, 2 conflicts, and 2 incomplete IDs.",
+      "Click North to inspect that branch’s records.",
+      "Click Duplicate candidate to find its cross-branch matches.",
+      "Open CID-001 to compare the matching identity and linked ID."
+    ],
+    "frames": 4
+  },
+  "internal-controls": {
+    "title": "Controls and remediation",
+    "period": "Review: 30 Sep 2026 · Simulated audit",
+    "groups": [
+      "Evidence required",
+      "Retest failed",
+      "Awaiting retest",
+      "Open",
+      "Closed"
+    ],
+    "chart": "Remediation status",
+    "branchTitle": "Unclosed findings by branch",
+    "purpose": "Identify overdue actions and failed retests, inspect the evidence, and decide what must happen before a finding can close.",
+    "steps": [
+      "Review 7 unclosed findings and 3 overdue actions.",
+      "Click East to focus on its outstanding controls.",
+      "Click Retest failed to isolate the overdue issue.",
+      "Open CTL-08 to inspect the failed test and corrective action."
+    ],
+    "frames": 4
+  }
+}
